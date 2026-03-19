@@ -22,7 +22,7 @@ let pets = [
 
 // TODO: Create a new pet and add it to the array. Return the new pet.
 module.exports.create = (name) => {
-  const newPet = { name, id: getId() };
+  const newPet = {  id: getId(), name };
   pets.push(newPet);
   return newPet;
 };
